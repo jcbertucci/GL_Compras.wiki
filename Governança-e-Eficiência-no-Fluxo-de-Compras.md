@@ -43,8 +43,50 @@ Abaixo, a planilha completa com os apontamentos oficiais da auditoria e respecti
 👉 [**EXECUTIVE SUMMARY – List of Identified Deficiencies (clique para abrir)**](https://glevents-my.sharepoint.com/:x:/r/personal/ricardo_nascimento_gl-events_com/_layouts/15/doc2.aspx?sourcedoc=%7BA49FE60E-D98A-4116-A99F-F4A7F9E6002F%7D&file=EXECUTIVE%20SUMMARY%20%E2%80%93%20List%20of%20identified%20deficiencies.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1)
 
 Essa planilha serviu como base para correlação **ponto a ponto** entre os apontamentos da auditoria e as propostas de melhoria descritas neste relatório.
+<details>
+<summary><strong>🧭 9 GO’s de Compras – Pilares Globais de Governança</strong></summary>
+
+1. **GO1 – Governance & Compliance**  
+   Garantir a segregação de funções, trilhas de auditoria e controles internos.  
+
+2. **GO2 – Procurement Policy**  
+   Assegurar a existência e aplicação de uma política formal de compras.  
+
+3. **GO3 – Purchase Request (RC)**  
+   Formalizar e aprovar previamente as requisições antes das cotações.  
+
+4. **GO4 – Sourcing Process**  
+   Conduzir processos de concorrência estruturados (RFI, RFQ, RFP, BID), com documentação completa.  
+
+5. **GO5 – Supplier Management**  
+   Homologar, avaliar e acompanhar a performance dos fornecedores.  
+
+6. **GO6 – Contract Management**  
+   Gerir contratos, vigências e cláusulas padrão em conformidade com as políticas corporativas.  
+
+7. **GO7 – Purchase Order (PO)**  
+   Emitir pedidos formalmente aprovados, vinculados ao orçamento e ao processo de compra.  
+
+8. **GO8 – Payment Control**  
+   Garantir integração entre Compras, Contas a Pagar e Controladoria, assegurando o controle de três vias (pedido, nota e pagamento).  
+
+9. **GO9 – Performance & Reporting**  
+   Monitorar KPIs, savings, compliance e relatórios de desempenho, fortalecendo a tomada de decisão baseada em dados.  
 
 </details>
+
+
+
+</details>
+
+⚠️ Sumário de Apontamentos da Auditoria - A seguir, os principais apontamentos pela Auditoria Global, correlacionados aos temas tratados neste relatório.
+
+| Nº | Tema do Apontamento | Descrição Resumida | Impacto | Correlação com GO’s | Status / Proposta |
+|----|----------------------|--------------------|----------|----------------------|--------------------|
+| **1** | **Qualification of the Need / Purchase Request (PR)** | PR (Pedido de Compra) não é emitido sistematicamente no SAP nem formalizado. PRs não qualificados nem revisados pela gestão (sem opção de aceitar/rejeitar). | **Risco alto de não conformidade e ausência de controle orçamentário.** | **GO3 – Purchase Request**<br>**GO1 – Governance & Compliance** | Endereçado na **Etapa 1 – Mapeamento do Cenário Atual** |
+| **2** | **Approbation Workflow** | PO (Pedido de Compra) emitidas diretamente pelo requisitante. Fluxo de aprovação inadequado no EBMS. Ausência de revisão anual da matriz de aprovação. | **Violação da segregação de funções e falhas de governança.** | **GO1 – Governance & Compliance**<br>**GO7 – Purchase Order** | Endereçado em **Workflow e Governança** |
+| **3** | **PO Raised After Contract** | 90% das POs são emitidas após a assinatura do contrato (até 78 dias depois). | **Risco de contratação sem cobertura orçamentária e desvio de compliance.** | **GO6 – Contract Management**<br>**GO7 – Purchase Order** | Endereçado em **Contratos e Negociações Anuais** |
+| **4** | **Supplier Database Management** | Dados sensíveis (bancários) armazenados sem validação ou contrachecagem formal. | **Risco de fraude, inconsistência e exposição de dados.** | **GO5 – Supplier Management**<br>**GO1 – Governance & Compliance** | Endereçado em **Gerenciamento de Fornecedores** |
 
 **Apontamento Auditado – ETAPA 1 (Classificação: MAJOR RISK)**  
 *“Uma Requisição de Compra (RC) não é emitida sistematicamente no SAP, nem aprovada.”*  
