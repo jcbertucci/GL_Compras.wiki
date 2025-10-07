@@ -35,9 +35,18 @@ O objetivo é que a GL avance de um modelo predominantemente **operacional** par
 
 ---
 <details>
-<summary><strong>🔍 Correlação com Auditoria e 9 GO’s de Compras</strong></summary>
+<summary><strong><span style="font-size: 20px; color:#0d47a1;">🔍 Correlação com Auditoria e 9 GO’s de Compras</span></strong></summary>
 
-**Apontamento Auditado – EATAPA 1 (Classificação: MAJOR RISK)**  
+📊 **Base de referência:**  
+Abaixo, a planilha completa com os apontamentos oficiais da auditoria e respectivas classificações (MAJOR, MINOR, OBS):
+
+👉 [**EXECUTIVE SUMMARY – List of Identified Deficiencies (clique para abrir)**](https://glevents-my.sharepoint.com/:x:/r/personal/ricardo_nascimento_gl-events_com/_layouts/15/doc2.aspx?sourcedoc=%7BA49FE60E-D98A-4116-A99F-F4A7F9E6002F%7D&file=EXECUTIVE%20SUMMARY%20%E2%80%93%20List%20of%20identified%20deficiencies.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1)
+
+Essa planilha serviu como base para correlação **ponto a ponto** entre os apontamentos da auditoria e as propostas de melhoria descritas neste relatório.
+
+</details>
+
+**Apontamento Auditado – ETAPA 1 (Classificação: MAJOR RISK)**  
 *“Um Pedido de Compra (PR) não é emitido sistematicamente no SAP nem formalizado.”*  
 *“O PR não é qualificado no SAP, não é revisado pela gestão adequada (sem opção de aprovar ou rejeitar).”*
 
