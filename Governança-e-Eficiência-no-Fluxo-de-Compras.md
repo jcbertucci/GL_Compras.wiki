@@ -34,6 +34,25 @@ O objetivo é que a GL avance de um modelo predominantemente **operacional** par
 </details>
 
 ---
+<details>
+<summary><strong>🔍 Correlação com Auditoria e 9 GO’s de Compras</strong></summary>
+
+**Apontamento Auditado – Item 1 (Classificação: MAJOR)**  
+*“Um Pedido de Compra (PR) não é emitido sistematicamente no SAP nem formalizado.”*  
+*“O PR não é qualificado no SAP, não é revisado pela gestão adequada (sem opção de aprovar ou rejeitar).”*
+
+**Correção Proposta neste Relatório:**  
+✔ Aprovação Obrigatória de RC.
+✔ Implantação de modelo unificado de RC com bloqueio sistêmico no SAP para RC sem centro de custo e verba aprovada.  
+✔ Reestabelecimento do fluxo de aprovação antes da emissão da PO (segregação de funções).  
+✔ Inclusão de etapa de qualificação obrigatória (RFI/RFQ/RFP) como gate de controle.  
+✔ Responsabilidade formal da área requisitante pela validação orçamentária.  
+
+**GO’s relacionados:**  
+1️⃣ *Governança e Segregação de Funções*  
+2️⃣ *Compliance e Integridade Processual*  
+3️⃣ *Padronização Global e Aderência ao Modelo Corporativo*  
+</details>
 
 ## Etapa 1 – Mapeamento do Cenário Atual 
 
