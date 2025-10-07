@@ -78,10 +78,10 @@
 </details>
 
 <ol>
+<li><strong>RC sem aprovação formal</strong>; aprovação fica na <strong>PO</strong> pelo próprio requisitante.</li>
 <li><strong>Sem tomada de preços prévia</strong> antes da solicitação.</li>
 <li><strong>Risco de ingerência e má gestão</strong> por falta de visão de custo.</li>
 <li><strong>Deslocamento indevido</strong> da responsabilidade orçamentária para Compras.</li>
-<li><strong>RC sem aprovação formal</strong>; aprovação fica na <strong>PO</strong> pelo próprio requisitante.</li>
 <li><strong>Fora da prática de mercado</strong>, comprometendo imparcialidade e controle.</li>
 <li><strong>Sem padronização e trilha</strong> (e-mail/WhatsApp/Teams); baixa rastreabilidade.</li>
 <li><strong>PO sem processo</strong> em casos sem RC formal.</li>
