@@ -375,7 +375,9 @@ Isso garante concorrência contínua, redução de lead time e padronização de
 <details>
 <summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
 
-- Consolidação de políticas de preço e fornecimento  
+- Consolidação de políticas de preço e fornecimento 
+- Garantir a confiabilidade da base de fornecedores, trabalhando com grandes players de mercado 
+- Alinhamento com regras de compliance a fim de mitigar a informalidade no fornecimento 
 - Redução de lead time e aumento de previsibilidade  
 - Facilitação das cotações e aprovações  
 - Controle de qualidade e padronização de insumos e serviços  
