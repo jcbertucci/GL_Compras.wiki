@@ -37,7 +37,7 @@ O objetivo é que a GL avance de um modelo predominantemente **operacional** par
 <details>
 <summary><strong>🔍 Correlação com Auditoria e 9 GO’s de Compras</strong></summary>
 
-**Apontamento Auditado – Item 1 (Classificação: MAJOR)**  
+**Apontamento Auditado – EATAPA 1 (Classificação: MAJOR RISK)**  
 *“Um Pedido de Compra (PR) não é emitido sistematicamente no SAP nem formalizado.”*  
 *“O PR não é qualificado no SAP, não é revisado pela gestão adequada (sem opção de aprovar ou rejeitar).”*
 
