@@ -369,7 +369,7 @@ Criação de um Scorecard de Desempenho, avaliando qualidade, prazo, conformidad
 <strong>GO’s:</strong> GO6 / GO9
 </details>
 
-### A aplicação de catálogos transforma o contrato em nao somente uma forma de proteção das partes, ou ainda, "para pagar", mas também um instrumento estratégico de custo, qualidade, velocidade e previsibilidade.  
+A aplicação de catálogos transforma o contrato em não somente uma forma de proteção das partes, ou ainda, "para pagar", mas também um instrumento estratégico de custo, qualidade, velocidade e previsibilidade.  
 Isso garante concorrência contínua, redução de lead time e padronização de insumos.
 
 <details>
@@ -443,6 +443,16 @@ O saving pode ser mensurado:
 ---
 
 ## ⚙️ Etapa 10 – Make or Buy
+Aplicar o conceito à realidade dos Venues, avaliando oportunidades de internalização de serviços hoje terceirizados, com estudo de viabilidade junto ao RH e demais áreas.
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Redução de custos fixos de terceiros no médio prazo  
+- Melhor aproveitamento de recursos e produtividade interna  
+- Decisões baseadas em análise técnica e econômica  
+
+</details>
 
 <details>
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
@@ -465,12 +475,16 @@ O saving pode ser mensurado:
 <strong>Apontamento 9:</strong> Performance & Reporting — <strong>HIGH</strong><br>
 <strong>GO’s:</strong> GO9 / GO4
 </details>
+A proposta visa estruturar o processo de Compras para gerar indicadores confiáveis, possibilitando monitoramento contínuo da performance e integração com o Supply Chain.
 
-### 🎯 Objetivos
-<ol>
-<li>Visão integrada: <strong>Planejamento → Compra → Recebimento → Pagamento → KPI</strong>.</li>
-<li>Dados únicos para decisão em tempo real.</li>
-</ol>
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Integração entre planejamento, compras e operações  
+- Visão de ponta a ponta da cadeia de suprimentos  
+- Dados confiáveis para decisões estratégicas  
+
+</details>
 
 ---
 
@@ -482,28 +496,86 @@ O saving pode ser mensurado:
 <strong>GO’s:</strong> GO1 / GO3 / GO7
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li><strong>Formalizar</strong> exceções com rastro e aprovações.</li>
-<li>Relatórios <strong>trimestrais</strong> e plano corretivo.</li>
-</ol>
+
+## Troubleshooting e Catálogo
+
+A implantação do catálogo contribui diretamente para reduzir informalidades e fortalecer o controle dos processos de compras.
+
+<details>
+<summary><strong>⚠️ Gestão de Exceções e Desvios de Processo</strong></summary>
+
+Deve ser criado um **repositório digital exclusivo para exceções**, contendo:
+
+- **Formulário padrão** com motivo, valores, justificativa e aprovação da Diretoria;  
+- **Classificação de exceção** (emergencial, técnica, jurídica, comercial);  
+- **Indicadores de reincidência** por área e motivo;  
+- **Relatório trimestral de exceções** apresentado à Diretoria e Auditoria.  
+
+Esse controle formaliza a transparência e reforça o compromisso de melhoria contínua, permitindo corrigir causas recorrentes.
+
+</details>
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Mitigação de desvios e informalidade processual  
+- Aumento da eficiência e rastreabilidade das solicitações  
+- Padronização operacional e melhoria contínua  
+
+</details>
 
 ---
 
-# 🧭 Correlação Geral – Auditoria x GO’s x Etapas
-| Apontamento | Class. | GO’s | Etapa | Proposta |
-|---|---|---|---|---|
-| Qualification of PR | MAJOR | GO1/GO3 | 1–2 | RC unificada + aprovação + qualificação |
-| Approbation Workflow | MAJOR | GO1/GO7 | 4 | Matriz de aprovação + trilha SAP |
-| PO After Contract | MAJOR | GO6/GO7 | 5 | Bloqueio por vigência (NetLex–SAP) |
-| Supplier Database | MAJOR | GO1/GO5 | 6 | Homologação + validação + scorecard |
-| Roles & Responsibilities | HIGH | GO1/GO9 | 3–4 | KPIs + redefinição de papéis |
-| Rate Card & Contract | HIGH | GO6/GO9 | 7 | Catálogos + contratos padrão |
-| Purchase Policy/ESG | HIGH | GO2/GO8 | 8 | Política ESG + travas SAP |
-| Make or Buy | HIGH | GO9 | 10 | Estudo de viabilidade/payback |
-| Performance & Reporting | HIGH | GO9 | 3, 9, 11 | BI consolidado |
-| Deviations & Exceptions | MAJOR/HIGH | GO1/GO3/GO7 | 12 | Repositório + auditoria |
+## Perguntas Norteadoras – Scorecard
+
+- Revisão das políticas de fornecedores com critérios ESG  
+- Inclusão de cláusulas ESG nos contratos  
+- Avaliação de risco socioambiental dos fornecedores  
+- Aderência ao código de conduta e políticas de compliance global  
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Aderência às políticas globais de sustentabilidade e ética  
+- Reforço da imagem institucional e reputacional da GL  
+- Maior controle sobre riscos sociais, ambientais e legais  
+
+</details>
 
 ---
+## Pontos de Atenção
 
-✅ **Conclusão:** cobertura integral dos apontamentos da auditoria, conectados aos **9 GO’s globais**, com ações **práticas, auditáveis e mensuráveis** para um modelo de Compras **estratégico e rastreável**.
+- Gestão de Notas Fiscais: novo processo com GUEPARDO (implementação prevista para o próximo ano)  
+- Concorrência: deve ser aplicada a partir da RC aprovada, não na etapa anterior  
+- Escopo e Sistemas de Compras: necessidade de padronização e integração sistêmica  
+
+<details>
+<summary><strong>📣 Comunicação e Engajamento Interno</strong></summary>
+
+A efetividade das mudanças depende da **adesão dos requisitantes e gestores**.  
+Recomenda-se implementar um plano de comunicação e capacitação com:
+
+- **Guias rápidos** sobre abertura de RC e tipos de demanda;  
+- **Campanhas internas** de esclarecimento sobre papéis e responsabilidades;  
+- **Treinamentos periódicos** presenciais e online;  
+- **Dashboard de acompanhamento** da performance do processo.  
+
+O objetivo é promover uma cultura em que Compras seja reconhecida como **parceira estratégica** e não apenas operacional.
+
+</details>
+
+<details>
+<summary><strong>🧮 Matriz de Risco & Maturidade</strong></summary>
+
+A adoção de uma **Matriz de Risco** permite priorizar esforços conforme o impacto e a probabilidade de falhas no processo:
+
+| Criticidade | Exemplo de Ocorrência | Ação Recomendada |
+|--------------|------------------------|------------------|
+| **Alta** | Compras sem orçamento ou sem contrato | Revisão imediata e bloqueio sistêmico |
+| **Média** | Fornecedor não homologado | Monitorar reincidência e reforçar controles |
+| **Baixa** | Retrabalho administrativo | Treinamento e ajuste de fluxo |
+
+O cruzamento dessa matriz com o **nível de maturidade do processo** permite traçar planos de evolução contínua e metas realistas para cada unidade.
+
+</details>
+
