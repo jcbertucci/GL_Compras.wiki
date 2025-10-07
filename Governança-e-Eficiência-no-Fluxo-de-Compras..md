@@ -72,7 +72,9 @@
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
 <div style="background:#f6f8fa;padding:10px;border-radius:8px;">
 <strong>Apontamento 1:</strong> Qualification of the Need / Purchase Request (PR) — <strong>MAJOR</strong><br>
-<strong>GO’s:</strong> GO3 (RC) / GO1 (Governança)<br>
+<strong>GO’s:</strong> GO3 (RC) / GO1 (Governança)<br> 
+<img width="695" height="69" alt="image" src="https://github.com/user-attachments/assets/58e59fc5-0f65-4026-a00d-601246c91ef7" />
+<br>
 <strong>Achado:</strong> PR/RC não emitido sistematicamente no SAP; sem qualificação e sem revisão gerencial (aceitar/rejeitar).
 </div>
 </details>
@@ -119,69 +121,95 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 </details>
 
 ---
-
-## 📋 Etapa 2 – Qualificação da Demanda (RFI, RFQ, RFP, BID)
-
+## Etapa 2 – Qualificação da Demanda (RFI, RFQ e RFP)
 <details>
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
 <div style="background:#f6f8fa;padding:10px;border-radius:8px;">
 <strong>Apontamento:</strong> Qualification of the Need — <strong>MAJOR</strong><br>
-<strong>GO’s:</strong> GO3 (RC) / GO4 (Sourcing)
+<strong>GO’s:</strong> GO3 (RC) / GO4 (Sourcing)<br> 
+<img width="695" height="69" alt="image" src="https://github.com/user-attachments/assets/58e59fc5-0f65-4026-a00d-601246c91ef7" />
+<br>
 </div>
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li><strong>Qualificação técnica/comercial</strong> obrigatória.</li>
-<li><strong>Isonomia</strong> e comparabilidade de propostas.</li>
-<li><strong>Rastreabilidade</strong> das decisões e compliance.</li>
-</ol>
+Quando a solicitação chega ao departamento de Compras, é fundamental aplicar um processo estruturado de qualificação da demanda, avaliando se se trata de um item de prateleira ou de um desenvolvimento.
+
+</details>
+
+### Objetivos da Qualificação
+- Instituir SLA de atendimento da área de Compras  
+- Aplicar RFI/RFQ/RFP/BID para detalhamento técnico e comercial  
+- Categorizar as demandas: Spot, Desenvolvimento, Projeto ou Contrato  
+- Classificar o nível de urgência: Baixa, Média, Alta e Desvio de Processo  
+- Criar o conceito de Desvio de Processo, aplicável em situações emergenciais sem concorrência formal  
 
 <details>
-<summary><strong>📝 RC completa = inicia SLA</strong></summary>
-<ol>
-<li>Tipo (produto/serviço/projeto/contrato)</li>
-<li>Natureza (spot/recorrente/desenvolvimento/emergencial)</li>
-<li>Urgência (baixa/média/alta/<em>desvio</em>)</li>
-<li>Centro de custo/orçamento (PEP)</li>
-<li>Anexos: ficha/ foto (produto) • <strong>escopo</strong> (serviço)</li>
-</ol>
+<summary><strong>📝 Requisitos mínimos para “RC completa” (gatilho de SLA)</strong></summary>
+
+A contagem do SLA inicia **somente com RC completa**, contendo:
+
+- **Tipo** (produto, serviço, projeto ou contrato)  
+- **Natureza** (spot, recorrente, desenvolvimento ou emergencial)  
+- **Grau de urgência** (baixa, média, alta ou desvio de processo)  
+- **Centro de custo / orçamento vinculado (PEP, etc.)**  
+- **Anexos obrigatórios** (foto/ficha técnica para produto; **escopo** para serviço)
+
+Esse padrão melhora qualidade de entrada, reduz retrabalho e dá previsibilidade ao requisitante.
+
+</details>
+
+### Qualificação – Responsabilidade de Compras
+Após o recebimento da RC, o time de Compras deve validar e qualificar a solicitação, confirmando a coerência das informações e definindo qual processo será aplicado: **RFI, RFQ, RFP ou BID.**
+
+<details>
+<summary><strong>📋 Quadro rápido – Classificação x Qualificação</strong></summary>
+
+| Etapa            | Responsável  | Ação                                                                 | Objetivo                                                        |
+|------------------|--------------|----------------------------------------------------------------------|----------------------------------------------------------------|
+| **Classificação**| Requisitante | Define **tipo, natureza, urgência** e informa **orçamento**         | Contexto, responsabilidade orçamentária e priorização           |
+| **Qualificação** | Compras      | **Valida** RC, escolhe **RFI / RFQ / RFP / BID** e conduz o processo| Isonomia, compliance e direcionamento correto do fluxo          |
+
+**Compras atua como gatekeeper**: não (re)classifica; **valida e direciona** conforme a política.
+
 </details>
 
 <details>
-<summary><strong>📋 Classificação x Qualificação</strong></summary>
+<summary><strong>🧭 Qualificação e Fluxo de Processos (RFI / RFQ / RFP / BID)</strong></summary>
 
-| Etapa | Responsável | Ação | Objetivo |
-|---|---|---|---|
-| <strong>Classificação</strong> | Requisitante | Define tipo/natureza/urgência + orçamento | Contexto & prioridade |
-| <strong>Qualificação</strong> | Compras | Valida RC e escolhe RFI/RFQ/RFP/BID | Isonomia & compliance |
+Essa qualificação garante que cada demanda siga o fluxo adequado, de acordo com sua natureza e complexidade:
 
-<div style="background:#f6f8fa;padding:8px;border-radius:8px;">
-<strong>Compras = gatekeeper:</strong> valida e direciona (não reclassifica).
-</div>
+| **Tipo de Demanda** | **Etapa / Ferramenta** | **Quando Utilizar** | **Resultado Esperado** |
+|----------------------|------------------------|----------------------|-------------------------|
+| **Pesquisa de soluções técnicas ou inovações para manutenção predial** | **RFI (Request for Information)** | Desenvolvimento(novos)e Fase inicial de projetos ou estudos de viabilidade | Mapeamento de mercado e identificação de fornecedores potenciais |
+| **Materiais de reposição elétrica, hidráulica, EPIs e itens padronizados** | **RFQ (Request for Quotation)** | Itens de Prateleira - consumo recorrente e baixo risco | Itens Prateleira e obtenção de melhores preços e prazos em condições comparáveis |
+| **Contratos de manutenção, limpeza técnica, climatização ou segurança** | **RFP (Request for Proposal)** | Serviços recorrentes e estratégicos | Seleção de fornecedor com base em desempenho, custo e SLA |
+| **Obras civis, reformas estruturais e ampliações prediais** | **BID (Processo de Licitação / Concorrência)** | Após RFP, com escopo e orçamento definidos | Concorrência transparente e melhor custo-benefício global |
+| **Projetos complexos de automação ou modernização predial** | **RFI + RFP + BID** | Desenvolvimento técnico de alto investimento | Processo completo de análise, cotação e contratação estratégica |
+| **Serviços padronizados ou fornecimentos de alto valor** | **RFQ / BID** | Itens de prateleira com grande impacto financeiro | Garantia de competitividade, transparência e economia |
+| **Reparos emergenciais em sistemas elétricos ou hidráulicos** | **Desvio de Processo (Formulário Emergencial)** | Situações críticas com urgência comprovada | Aquisição imediata com rastreabilidade e aprovação formal |
+
+Essa estrutura padroniza o uso das ferramentas e reforça a rastreabilidade, garantindo que cada tipo de demanda siga o processo mais eficiente e aderente às boas práticas de compras corporativas.
+
 </details>
 
 <details>
-<summary><strong>🧭 Matriz de ferramenta</strong></summary>
+<summary><strong>🆘 Desvio de Processo – requisitos de controle</strong></summary>
 
-| Demanda | Ferramenta | Quando | Resultado |
-|---|---|---|---|
-| Soluções/inovação | <strong>RFI</strong> | Desenvolvimento/viabilidade | Mapeamento |
-| Itens prateleira | <strong>RFQ</strong> | Recorrente/baixo risco | Melhor preço/prazo |
-| Serviços estratégicos | <strong>RFP</strong> | Manutenção/segurança etc. | Desempenho + SLA |
-| Obras/projetos | <strong>BID</strong> | Pós-RFP (escopo+budget) | Concorrência |
-| Alto valor padronizado | <strong>RFQ/BID</strong> | Grande impacto | Competitividade |
-| Emergência | <strong>Desvio</strong> | Urgência comprovada | Rastro + aprovação |
+- **Formulário padrão obrigatório** (justificativa, valor, fornecedores envolvidos, motivo da não concorrência)  
+- **Aprovação de Diretoria** para autorização da exceção  
+- Registro em base própria para **indicadores de exceção** (% do total, valores, áreas, causas)  
+- Auditoria periódica para evitar recorrência e endereçar ações corretivas  
+
 </details>
 
 <details>
-<summary><strong>🆘 Desvio de Processo – Controles</strong></summary>
-<ol>
-<li>Formulário padrão (justificativa, valores, fornecedores, motivo).</li>
-<li>Aprovação <strong>Diretoria</strong>.</li>
-<li>Indicadores de exceção (%/valor/área/causa).</li>
-<li>Auditorias periódicas.</li>
-</ol>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Melhoria na qualidade das solicitações e definição técnica das demandas  
+- Redução de urgências e improvisos operacionais  
+- Maior transparência e previsibilidade nas decisões de compra  
+- Base estruturada para geração de indicadores e acompanhamento de performance  
+
 </details>
 
 ---
@@ -194,26 +222,42 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 <strong>GO:</strong> GO9 (Performance & Reporting)
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li>Instituir <strong>painéis BI</strong> de performance e compliance.</li>
-<li>Medição de <strong>ciclo, savings, aderência contratual</strong>.</li>
-</ol>
+### 🎯 Com a qualificação estruturada da demanda, será possível:
+- Mensurar o percentual de compras fora de catálogo  
+- Identificar o volume de demandas urgentes  
+- Medir o cumprimento do SLA de Compras  
+- Monitorar níveis de concorrência, lead time e savings  
 
 <details>
-<summary><strong>📈 KPIs recomendados</strong></summary>
-<ol>
-<li>% RC com orçamento validado</li>
-<li>Lead time ponta a ponta por categoria</li>
-<li>% fornecedores homologados</li>
-<li>Taxa de adesão a contratos</li>
-<li>% savings <em>sustentados</em></li>
-</ol>
+<summary><strong>📊 KPIs Estratégicos de Compras</strong></summary>
+
+Além dos indicadores operacionais já existentes, é necessário monitorar KPIs estratégicos que expressem governança e eficiência global:
+
+- **% de demandas com orçamento validado**  
+- **Tempo médio de ciclo de compra (lead time total)**  
+- **% de fornecedores homologados por categoria**  
+- **Taxa de adesão a contratos vigentes (compliance contratual)**  
+- **% de savings sustentados (não pontuais)**  
+
+Esses indicadores fortalecem a previsibilidade, permitem análises por BU e suportam decisões táticas e de longo prazo.
+
+</details>
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Criação de métricas auditáveis e indicadores de performance  
+- Maior previsibilidade e controle sobre entregas  
+- Identificação de gargalos e oportunidades de economia real  
+
 </details>
 
 ---
 
 ## ⚙️ Etapa 4 – Workflow e Governança
+Hoje, o solicitante atua também como aprovador final, o que compromete a imparcialidade e a concorrência.  
+A nova proposta prevê que a aprovação ocorra no momento da requisição, com a obrigatoriedade de um orçamento prévio trazido pelo solicitante.  
+Após a RC aprovada, a área de Compras assume o processo, realizando a qualificação comercial e definindo se se trata de uma compra de prateleira ou um desenvolvimento.  
 
 <details>
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
@@ -223,38 +267,46 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 
 ### 🎯 Objetivos
 <ol>
-<li><strong>Segregação de funções</strong> e hierarquia clara.</li>
-<li>Integração <strong>Compras–Controladoria–Financeiro</strong>.</li>
-<li><strong>Trilha completa</strong> (SAP/BI).</li>
+<li><strong>Segregação de funções</strong>
+</li>
+<li>Adequação às práticas de mercado<strong>Compras–Controladoria–Financeiro</strong>.</li>
+<li><strong>Aumenta a Isonomia nas concorrências</strong>.</li>
 </ol>
 
 <details>
-<summary><strong>🤝 Integração interdepartamental</strong></summary>
+<summary><strong>🤝 Estudo de Fluxo 
+</strong></summary>
 <ol>
-<li>Ritos mensais (budget & pipeline).</li>
+<li>
+<img width="984" height="625" alt="image" src="https://github.com/user-attachments/assets/3a12a46f-7628-44ff-a11e-8b73844cbd92" />
+Ritos mensais (budget & pipeline).</li>
 <li>Revisão anual da <strong>matriz de aprovação</strong>.</li>
 <li>Painéis por centro de custo e limite.</li>
-</ol>
-</details>
-
-<details>
-<summary><strong>🏁 Award & contratação</strong></summary>
-<ol>
-<li>Ata/Relatório (critérios, pesos, justificativa).</li>
-<li>Comunicação de Award + dossiê.</li>
-<li>Pedido/Contrato conforme modalidade.</li>
-<li>Handover para Contract Management (SLAs/KPIs).</li>
 </ol>
 </details>
 
 ---
 
 ## 📜 Etapa 5 – Contratos e Negociações Anuais
-
 <details>
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
-<strong>Apontamento 3:</strong> PO Raised After Contract — <strong>MAJOR</strong><br>
+<strong>Apontamento 3:</strong> PO Raised Before Contract — <strong>MAJOR</strong><br>
 <strong>GO’s:</strong> GO6 / GO7
+</details>
+
+- Consolidar demandas por BU, com controle de vigência, valores e descrição  
+- Padronizar cláusulas contratuais e aditivos  
+- Inserir campos obrigatórios: início, término, SLA, spend e descrição detalhada  
+- Futuramente, bloquear POs para fornecedores sem contrato vigente  
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Redução de riscos contratuais e maior controle sobre vigências e escopos  
+- Melhoria na rastreabilidade jurídica e operacional  
+- Prevenção de contratações sem cobertura contratual  
+- Visão consolidada de compromissos e prazos por BU  
+
 </details>
 
 ### 🎯 Objetivos
@@ -274,11 +326,26 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 <strong>GO’s:</strong> GO5 / GO1
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li>Base única + <strong>homologação</strong> obrigatória.</li>
-<li><strong>Scorecard</strong> e compliance contínuos.</li>
-</ol>
+### Homologação e Critérios
+A base de fornecedores é extensa, reflexo da baixa criticidade na homologação.  
+Devem ser adotados critérios mínimos:  
+- Regime tributário e porte financeiro  
+- Classificação fiscal  
+- Existência de ambiente virtual (site, canal institucional)  
+- Tempo mínimo de abertura da empresa  
+
+### Scorecard de Fornecedores
+Criação de um Scorecard de Desempenho, avaliando qualidade, prazo, conformidade e sustentabilidade.
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Base de fornecedores mais qualificada e confiável  
+- Redução de riscos fiscais, jurídicos e reputacionais  
+- Melhoria contínua via avaliação de desempenho (scorecard)  
+- Aderência a critérios ESG e políticas globais de compliance  
+
+</details>
 
 <details>
 <summary><strong>📋 Scorecard (exemplo)</strong></summary>
@@ -302,11 +369,18 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 <strong>GO’s:</strong> GO6 / GO9
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li>Padronizar preços/insumos via <strong>catálogos</strong>.</li>
-<li>Mais <strong>previsibilidade</strong> e <strong>agilidade</strong>.</li>
-</ol>
+### A aplicação de catálogos transforma o contrato em nao somente uma forma de proteção das partes, ou ainda, "para pagar", mas também um instrumento estratégico de custo, qualidade, velocidade e previsibilidade.  
+Isso garante concorrência contínua, redução de lead time e padronização de insumos.
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Consolidação de políticas de preço e fornecimento  
+- Redução de lead time e aumento de previsibilidade  
+- Facilitação das cotações e aprovações  
+- Controle de qualidade e padronização de insumos e serviços  
+
+</details>
 
 ---
 
@@ -318,13 +392,17 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 <strong>GO’s:</strong> GO2 / GO8
 </details>
 
-### 🎯 Objetivos
-<ol>
-<li>Regular pequenas compras e <strong>evitar fracionamento</strong>.</li>
-<li>Inserir <strong>ESG</strong> e compliance em todas as transações.</li>
-</ol>
+### O objetivo não é restringir, mas regulamentar.  
+Aplicar travas sistêmicas no SAP: se um usuário não comprador realizar mais de três compras de R$ 5 mil com o mesmo fornecedor no mês, ou compras repetidas, o sistema deve bloquear a transação.
 
 <details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Prevenção de fracionamento de compras e riscos de bypass  
+- Maior controle e integridade das pequenas despesas  
+- Automação de regras e redução de intervenção manual  
+
+</details>
 <summary><strong>⚙️ Controles SAP</strong></summary>
 <ol>
 <li>Alertas de repetição por CNPJ.</li>
@@ -336,6 +414,19 @@ Ref. de governança: <strong>planejamento + formalização + padronização</str
 ---
 
 ## 💹 Etapa 9 – Saving e Eficiência de Custos
+O saving pode ser mensurado:
+- A partir da tomada de preços prévia à aprovação da RC  
+- Pela redução obtida frente ao menor preço anterior  
+- Pelo ganho de gestão de estoque e eventuais Rebates  
+
+<details>
+<summary><strong>👁️ Benefícios (clique para expandir)</strong></summary>
+
+- Mensuração real dos ganhos obtidos em cada negociação  
+- Criação de métricas de economia sustentada  
+- Reforço da cultura de eficiência e gestão de valor  
+
+</details>
 
 <details>
 <summary><strong>🧩 Correlação com Auditoria (expandir)</strong></summary>
