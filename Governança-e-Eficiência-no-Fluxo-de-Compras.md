@@ -47,8 +47,8 @@ Essa planilha serviu como base para correlação **ponto a ponto** entre os apon
 </details>
 
 **Apontamento Auditado – ETAPA 1 (Classificação: MAJOR RISK)**  
-*“Um Pedido de Compra (PR) não é emitido sistematicamente no SAP nem formalizado.”*  
-*“O PR não é qualificado no SAP, não é revisado pela gestão adequada (sem opção de aprovar ou rejeitar).”*
+*“Uma Requisição de Compra (RC) não é emitida sistematicamente no SAP, nem aprovada.”*  
+*“A RC não é qualificado, não é revisado pela gestão adequada (sem opção de aprovar ou rejeitar).”*
 
 **Correção Proposta neste Relatório:**  
 ✔ Aprovação Obrigatória de RC.\
