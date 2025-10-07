@@ -57,27 +57,17 @@ Essa planilha serviu como base para correlação **ponto a ponto** entre os apon
 ✔ Inclusão de etapa de qualificação obrigatória (RFI/RFQ/RFP) como gate de controle.  
 ✔ Responsabilidade formal da área requisitante pela validação orçamentária.  
 
-**GO’s relacionados:**  
-1️⃣ *Governança e Segregação de Funções*  
-2️⃣ *Compliance e Integridade Processual*  
-3️⃣ *Padronização Global e Aderência ao Modelo Corporativo*  
 </details>
 
-## Etapa 1 – Mapeamento do Cenário Atual 
+## 🔹Etapa 1 – Diagnóstico – Situação Atual
 
-Atualmente, o solicitante não realiza uma tomada de preços prévia antes de abrir uma solicitação de compras.  
-Esse modelo favorece ingerências e má gestão de verbas, já que o requisitante não possui visão clara de custo.  
-Assim, ele acaba transferindo uma responsabilidade orçamentária que deveria permanecer na sua área de origem, e não em Compras.
-
-**Além disso, a RC não passa por aprovação formal, ficando a aprovação restrita à PO, onde o próprio requisitante atua como aprovador final — o que foge à prática de mercado e fragiliza a imparcialidade e o controle do processo.**  
-Outro ponto crítico é a **ausência de padronização** nas requisições, que chegam por diversos canais como e-mail, ligação, WhatsApp ou Teams, **sem rastreabilidade ou detalhamento adequado** — e, por vezes, **sem RC formal**, resultando em **POs emitidas sem processo prévio**.
-
-> 🔎 **Observação – Correlação com Apontamento de Auditoria (Item 1 – Classificação: MAJOR)**  
-> Este trecho corresponde diretamente ao **primeiro apontamento da auditoria**, que identificou como falha grave o fato de que **as Requisições de Compra (RC)** não são **emitidos nem formalizados no SAP**, além de **não passarem por qualificação ou revisão gerencial** (sem opção de *aceitar/rejeitar*).  
->  
-> Essa lacuna foi classificada como **de alto risco**, pois compromete a segregação de funções, a rastreabilidade e o controle de gestão — pilares fundamentais de governança corporativa.  
->  
-> As propostas apresentadas nesta etapa visam **endereçar integralmente esse apontamento**, restabelecendo o controle formal da requisição, a validação orçamentária prévia e a segregação de papéis entre requisitante e aprovador.
+- O **solicitante não realiza uma tomada de preços prévia** antes de abrir a solicitação de compras.  
+- Esse modelo **favorece ingerências e má gestão de verbas**, já que o requisitante **não possui visão clara de custo**.  
+- Há **transferência indevida da responsabilidade orçamentária** para o setor de Compras, quando deveria permanecer na **área de origem da despesa**.  
+- A **RC (Requisição de Compras) não passa por aprovação formal**, ficando a aprovação **restrita à PO (Pedido de Compra)**, onde o próprio requisitante atua como **aprovador final**.  
+- Esse cenário **foge às práticas de mercado**, **fragiliza a imparcialidade** e **enfraquece o controle do processo**.  
+- Observa-se **ausência de padronização nas requisições**, enviadas por diversos canais (e-mail, ligação, WhatsApp, Teams), **sem rastreabilidade nem detalhamento adequado**.  
+- Em alguns casos, **não há RC formal**, resultando em **emissão de POs sem processo prévio**.
 
 
 **Além disso, a RC não passa por aprovação formal, ficando a aprovação restrita à PO, onde o próprio requisitante atua como aprovador final — o que foge à prática de mercado e fragiliza a imparcialidade e o controle do processo.**  
