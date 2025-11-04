@@ -50,15 +50,15 @@
 <details>
 <summary><strong>🧭 9 GO’s de Compras – Pilares Globais de Governança</strong></summary>
 <ol>
-<li><strong>GO1 – Governance & Compliance</strong></li>
-<li><strong>GO2 – Procurement Policy</strong></li>
-<li><strong>GO3 – Purchase Request (RC)</strong></li>
-<li><strong>GO4 – Sourcing Process</strong></li>
-<li><strong>GO5 – Supplier Management</strong></li>
-<li><strong>GO6 – Contract Management</strong></li>
-<li><strong>GO7 – Purchase Order (PO)</strong></li>
-<li><strong>GO8 – Payment Control</strong></li>
-<li><strong>GO9 – Performance & Reporting</strong></li>
+<li><strong>GO1 – P2P</strong></li>
+<li><strong>GO2 – Contract</strong></li>
+<li><strong>GO3 – Supplier panel</strong></li>
+<li><strong>GO4 – Savings</strong></li>
+<li><strong>GO5 – Make or Buy</strong></li>
+<li><strong>GO6 – Supply chain management</strong></li>
+<li><strong>GO7 – Trouble Shooting</strong></li>
+<li><strong>GO8 – ESG / compliancy roadmap </strong></li>
+<li><strong>GO9 – Chilian Purchasing team​</strong></li>
 </ol>
 </details>
 
