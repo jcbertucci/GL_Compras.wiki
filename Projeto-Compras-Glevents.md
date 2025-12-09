@@ -1401,13 +1401,264 @@ Sugestão de tópicos (para preencher depois):
 
 # 7. Contratos e Controle Sistêmico
 
-*(parte do conteúdo já está dispersa em 1, 2 e 3 – aqui será consolidada a visão)*
-
 - Política de contratos guarda-chuva;  
 - Construção e manutenção de catálogos;  
 - Controle de saldo e teto contratual;  
 - Rate card e reajustes;  
 - Governança de renovação / encerramento de contratos.
+# 7. Contratos e Controle Sistêmico  
+## Integração Netlex + SAP + Power BI
+
+Esta seção trata da **gestão contratual integrada**, conectando:
+
+- **Netlex** – como repositório jurídico e fluxo de elaboração/assinatura;  
+- **SAP (Contratos de Medição / Outline Agreements)** – como controle de teto de spend e amarração com RC/PO;  
+- **SharePoint + Power BI** – como camada de consolidação, visualização e gestão para todos os envolvidos.
+
+O objetivo é sair de um uso meramente “operacional” do contrato (pagar a fatura) e evoluir para um modelo em que:
+
+- vigência, escopo, valores e aditivos sejam **claros, rastreáveis e padronizados**;  
+- os dados possam ser **extraídos automaticamente** e usados para gestão proativa (renovações, consumo de teto, desempenho do fornecedor).
+
+---
+
+## 7.1. Objetivos da gestão contratual integrada
+
+- Ter **relatórios confiáveis** de todos os contratos em vigor (Netlex) para alimentar um **repositório único** (SharePoint) e dashboards (Power BI).  
+- Controlar **vigências** e **renovações** de forma proativa, com base:
+  - nas datas contratuais e  
+  - na avaliação do fornecedor (scorecard).  
+- Usar o **SAP Contratos** como “teto sistêmico” de spend:
+  - cada RC e PO consome o saldo desse contrato de medição;  
+  - ao esgotar o teto, é necessário **aditivar** o contrato jurídico (Netlex).  
+- Atender às demandas da auditoria:
+  - reduzir casos de contrato feito **após** a PO;  
+  - garantir alinhamento entre contrato jurídico, contrato SAP e execução financeira.
+
+---
+
+## 7.2. Problemas atuais na plataforma Netlex
+
+Hoje, apesar de o Netlex ser uma plataforma de gestão de contratos, há **limitações que impedem o uso sistêmico dos dados**, entre elas:
+
+1. **Relatórios deficitários**
+   - O relatório exportado **não reflete tudo que foi alterado** após o preenchimento do questionário inicial.  
+   - Alterações feitas na etapa de **“Editar contrato”** (pós-questionário) não aparecem corretamente no relatório.
+
+2. **Campo “objeto” não padronizado**
+   - Um dos campos mais importantes (“objeto”) normalmente vem com descrições genéricas, do tipo:  
+     > “Fornecimento de bens/serviços conforme anexo”.  
+   - Isso tira do aprovador a visão **do que está sendo contratado**; o e-mail de aprovação **não traz os anexos**, o que agrava o problema.  
+   - Resultado: o gestor aprova sem ter clareza do escopo.
+
+3. **Aditivos sem visão do valor total atualizado**
+   - Aditivos muitas vezes registram apenas o **acréscimo de valor**, sem deixar claro o **novo valor total do contrato**.  
+   - Na prática, o sistema e os relatórios confundem:
+     - “valor adicional” x “valor total atualizado (base + aditivos)”.  
+   - Fica difícil entender rapidamente **quanto já foi comprometido** naquele contrato guarda-chuva.
+
+4. **Contratos HH / guarda-chuva sem teto explícito**
+   - Em contratos de **hora-homem (HH)** ou guarda-chuva:
+     - não há campo bem definido para o **valor máximo que o contrato comporta**;  
+     - o objeto não traz premissas mínimas claras (ex.: “teto financeiro de R$ X para período Y”).  
+   - Isso impede uma leitura rápida sobre **limite de exposição** com aquele fornecedor.
+
+5. **Notificações limitadas de vigência**
+   - O Netlex costuma notificar apenas a **pessoa que criou o contrato**, e não todos os stakeholders (compras, requisitante, jurídico, gestor da área).  
+   - Isso torna ainda mais crítico que os **relatórios sejam confiáveis**, para que possamos:
+     - extrair os dados;  
+     - publicar no SharePoint;  
+     - e usar o Power BI como “radar de vigência”.
+
+---
+
+## 7.3. Requisitos para um relatório de contratos confiável
+
+Para que possamos automatizar a extração de dados do Netlex e alimentar o SharePoint/Power BI, são necessários alguns requisitos mínimos:
+
+1. **Relatório baseado sempre na última versão do contrato**
+   - O relatório deve refletir **a versão consolidada**, incluindo:
+     - questionário inicial;  
+     - alterações feitas em “Editar contrato”;  
+     - aditivos aprovados.  
+   - Ponto-chave: o campo “objeto”, vigências e valores precisam refletir a **situação atual**, não apenas o cadastro inicial.
+
+2. **Campos essenciais padronizados**
+   - Identificação única do contrato (ID Netlex + código interno).  
+   - Fornecedor (nome e CNPJ).  
+   - Unidade/empresa GL Events (CNPJ/filial).  
+   - Tipo de contrato (fixo, HH, guarda-chuva, prestação de serviços, fornecimento, etc.).  
+   - Data de início e data de término (e, se houver, data de renovação automática).  
+   - Situação (ativo, encerrado, em renovação, rescindido, etc.).  
+   - Valor:
+     - valor original;  
+     - soma dos aditivos;  
+     - **valor total atualizado** (campo calculado ou explicitado).  
+
+3. **Referência cruzada com SAP**
+   - Campo para registrar o **número do contrato SAP** (outline agreement) associado.  
+   - Com isso, conseguimos cruzar:
+     - consumo do contrato no SAP (POs/medição)  
+     - com dados jurídicos e de vigência no Netlex.
+
+4. **Campos para gestão de renovação**
+   - Flag de “renovação automática” x “renovação mediante avaliação”.  
+   - Campo para linkar com **scorecard** do fornecedor (avaliado pelo requisitante).  
+   - Data de “ponto de atenção para renovação” (ex.: 60 ou 90 dias antes do término).
+
+---
+
+## 7.4. Padronização do campo “objeto” e formulário específico
+
+Para resolver o problema de objetos genéricos, a proposta é:
+
+1. **Criar um “formulário de objeto” dentro do Netlex**
+   - Estruturado em campos, por exemplo:
+     - **Resumo do objeto** (1–2 frases claras);  
+     - **Escopo principal** (lista de entregas/serviços);  
+     - **Premissas e limites** (ex.: plafond financeiro, áreas atendidas, locais de execução);  
+     - **Para contratos HH/guarda-chuva**:
+       - valor máximo global;  
+       - período de vigência;  
+       - tipos de serviço cobertos.  
+
+2. **Tornar o objeto “legível em texto corrido”**
+   - A partir do formulário, o Netlex gera um texto padrão do objeto, que:
+     - é inserido no corpo do contrato;  
+     - aparece no e-mail de aprovação;  
+     - aparece no relatório exportado.
+
+3. **Obrigatoriedade de detalhamento mínimo**
+   - Não permitir objetos apenas com “conforme anexo”.  
+   - Anexos continuam sendo referência jurídica, mas o **texto do objeto** já deve dar visão clara a qualquer gestor/avaliador.
+
+---
+
+## 7.5. Tratamento de aditivos e valor total do contrato
+
+Para resolver a confusão entre valor adicional e valor total, a proposta é:
+
+- Em cada aditivo, o Netlex deve registrar:
+  - **Valor do aditivo** (acréscimo ou redução).  
+  - **Valor total atualizado do contrato** após o aditivo.  
+
+- O relatório deve sempre trazer:
+  - coluna de **valor original**;  
+  - coluna de **soma dos aditivos**;  
+  - coluna de **valor total atualizado** (para ser usada como referência principal nos dashboards).  
+
+- Para contratos HH/guarda-chuva:
+  - o **valor total atualizado** funciona como **teto de horas/serviços** para aquele período;  
+  - isso será espelhado no **contrato SAP** correspondente.
+
+---
+
+## 7.6. Fluxo de dados: Netlex → SharePoint → Power BI
+
+Com os relatórios confiáveis, o fluxo desejado é:
+
+1. **Netlex**
+   - Gera relatório completo e atualizado com:
+     - vigências;  
+     - valores;  
+     - tipo de contrato;  
+     - fornecedor;  
+     - status;  
+     - vínculo com contrato SAP.
+
+2. **Extração automática / periódica**
+   - Robô (RPA), integração ou export agendada extrai o relatório e grava em pasta controlada (ex.: SharePoint/OneDrive).
+
+3. **SharePoint**
+   - Tabelas de contratos em formato estruturado (Excel/CSV).  
+   - Ambiente único acessível a Compras, Jurídico, Controladoria e áreas requisitantes.
+
+4. **Power BI**
+   - Dashboards para:
+     - **vigências e renovações** (contratos a vencer em 30/60/90 dias);  
+     - **consumo vs teto** (via integração com SAP);  
+     - **distribuição de contratos por fornecedor, tipo, área, valor**;  
+     - alertas visuais para contratos sem vínculo SAP, sem valor total definido, etc.
+
+5. **Comunicação/substituição das notificações manuais**
+   - Em vez de depender apenas de e-mails de alerta do Netlex para o criador do contrato:
+     - os dashboards passam a ser **fonte de verdade** para todos os stakeholders;  
+     - pode-se configurar **alertas no Power BI** (por e-mail) para contratos próximos do vencimento.
+
+---
+
+## 7.7. Integração com Contratos SAP (teto de spend)
+
+A integração com o módulo de contratos do SAP traz uma camada adicional de controle:
+
+1. **Criação do contrato SAP com teto financeiro**
+   - Para cada contrato guarda-chuva/HH relevante, é criado um **contrato de medição no SAP** com:
+     - fornecedor;  
+     - lista de serviços/itens;  
+     - **teto de valor** (alinhado ao valor total contratado no Netlex).
+
+2. **Consumo via RC e PO**
+   - RCs e POs passam a referenciar o **número do contrato SAP**, consumindo seu saldo.  
+   - Conforme as medições e POs são lançadas, o saldo do contrato diminui.
+
+3. **Esgotamento do contrato SAP**
+   - Quando o teto é alcançado:
+     - o SAP bloqueia novos lançamentos acima do saldo;  
+     - é necessário **aditivar o contrato** (Netlex) e, em seguida, **atualizar o contrato SAP** com o novo teto.  
+   - Isso impede que a empresa ultrapasse, sem controle, o valor originalmente pactuado.
+
+4. **Alinhamento com apontamento da auditoria**
+   - Redução de casos em que:
+     - primeiro se faz a PO;  
+     - só depois se formaliza o contrato.  
+   - Passamos a operar com:
+     - contrato jurídico (Netlex) → contrato SAP → RC/PO,  
+     - tudo amarrado a um teto e a um processo de aprovação.
+
+---
+
+## 7.8. Ganhos esperados com a melhoria do Netlex + SAP
+
+**Transparência e controle**
+
+- Relatórios do Netlex passam a refletir a **realidade contratual** (vigência, objeto, valor total atualizado).  
+- Painéis em Power BI oferecem visão consolidada para diretoria, compras, jurídico e áreas usuárias.
+
+**Proatividade em renovações**
+
+- Fácil identificação de contratos a vencer em 30/60/90 dias.  
+- Possibilidade de cruzar:
+  - proximidade de vencimento + scorecard do fornecedor →  
+    decidir se renova, reabre BID ou encerra relação.
+
+**Conformidade com auditoria**
+
+- Redução de contratos feitos após a PO.  
+- Clareza na relação:
+  - contrato jurídico (Netlex);  
+  - contrato SAP (teto de spend);  
+  - execução financeira (POs, medições, pagamentos).
+
+**Melhor leitura para aprovadores**
+
+- Objetos padronizados e claros;  
+- E-mails de aprovação com resumo do objeto (e, idealmente, link para os anexos);  
+- Menos risco de aprovar “no escuro”.
+
+**Gestão eficiente de contratos guarda-chuva/HH**
+
+- Visão clara do **teto de cada contrato** e do **consumo acumulado**;  
+- Menos risco de estouro de contrato sem percepção;  
+- Ações de aditivo e renegociação mais bem embasadas.
+
+---
+
+> **Resumo da seção 7:**  
+> - Ajustar o Netlex (questionário, objeto, aditivos, relatórios) para gerar dados confiáveis.  
+> - Conectar esses dados ao SharePoint + Power BI para gestão compartilhada.  
+> - Amarrar contratos jurídicos aos contratos SAP com teto de spend, usando RC e PO como ferramentas de controle.  
+> - Atender auditoria, reduzir retrabalho e dar visibilidade real sobre “quanto, com quem e até quando” estamos contratando.
+
 
 ---
 
