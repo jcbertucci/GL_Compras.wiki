@@ -164,7 +164,7 @@ A ideia é que qualquer pessoa, lendo apenas esta parte, consiga entender:
 ---
 
 ### 1.3.1. RFI – Request for Information
-
+serviço não tyem escopo e pode ser usado para tomada de preço
 **O que é**  
 A RFI é uma **consulta de informações ao mercado**. Serve para entender melhor:
 
@@ -199,8 +199,8 @@ Não é uma cotação final, é uma **fase exploratória**.
 
 ---
 
-### 1.3.2. RFQ – Request for Quotation
-
+### 1.3.2. RFQ – Request for Quotation  - caiu - 
+ 
 **O que é**  
 A RFQ é o **pedido formal de cotação**. É usada quando o escopo já está definido e o objetivo é **coletar preços e condições comerciais comparáveis**.
 
@@ -237,7 +237,7 @@ A RFP é um **pedido de proposta técnica + comercial**. Ela é utilizada quando
 
 **Quando usar**
 
-- Projetos complexos;  
+- Projetos;  
 - Serviços de médio/alto valor;  
 - Contratos de longo prazo;  
 - Situações em que o fornecedor precisa propor **metodologia, equipe, cronograma, indicadores de desempenho (SLAs)**.
@@ -265,7 +265,7 @@ A RFP é um **pedido de proposta técnica + comercial**. Ela é utilizada quando
 ### 1.3.4. Tomada de Preço
 
 **O que é**  
-A tomada de preço é uma **cotação simplificada**, normalmente com 2 ou 3 fornecedores, para **itens de menor valor e baixa complexidade**.
+A tomada de preço é uma **cotação simplificada**, com um fornecedor base, para **itens de menor valor e baixa complexidade**.
 
 **Quando usar**
 
@@ -430,9 +430,10 @@ Itens de catálogo são **produtos ou serviços padronizados**, com:
 
 | Qualificação        | Quando usar                                                                 | Quem aciona primeiro       | Precisa de BID agora?                    | Usa contrato SAP?                        | SLA típico*                   | Observações-chave                                                                                           |
 |---------------------|-----------------------------------------------------------------------------|----------------------------|------------------------------------------|-------------------------------------------|-------------------------------|------------------------------------------------------------------------------------------------------------|
-| RFI                 | Quando ainda não se sabe exatamente qual solução/tecnologia usar; fase de estudo de mercado. | Área requisitante + Compras | Não. É fase exploratória.                | Não necessariamente. Pode levar a um futuro BID/contrato. | Ex.: 5 a 10 dias             | Serve para entender opções, players, tecnologias e faixas de preço antes de fechar o escopo.              |
-| RFQ                 | Quando o escopo já está definido e o objetivo é obter preços comparáveis.   | Área requisitante          | Sim, em formato de cotação estruturada.  | Ainda não, mas pode resultar em contrato ou PO direta.    | Ex.: 3 a 7 dias              | Usada em compras pontuais ou de menor complexidade, com foco em preço e condições comerciais.             |
-| RFP                 | Quando é necessário avaliar proposta técnica + comercial (serviços, projetos, soluções complexas). | Área requisitante + Compras | Sim, como concorrência/BID formal.       | Pode originar contratos SAP e/ou POs vinculadas.          | Ex.: 10 a 20 dias            | Envolve critérios técnicos, cronograma, metodologia, equipe, SLAs; exige análise mais profunda.           |
+| Tomada de preço                 |  |  |                |  |              |                |
+| RFI                 | Quando ainda não se sabe exatamente qual solução/tecnologia usar; fase de estudo de mercado. | Área requisitante + Compras | Não. É fase exploratória.                | Não necessariamente. Pode levar a um futuro BID/contrato. | Ex.: 5 dias/ se necessário VT 10 dias             | Serve para entender opções, players, tecnologias e faixas de preço antes de fechar o escopo.              |
+| RFQ                 | Quando o escopo já está definido e o objetivo é obter preços comparáveis.   | Área requisitante          | Sim, em formato de cotação estruturada.  | Ainda não, mas pode resultar em contrato ou PO direta.    | Ex.: 5 dias              | Usada em compras pontuais ou de menor complexidade, com foco em preço e condições comerciais.             |
+| RFP                 | Quando é necessário avaliar proposta técnica + comercial (serviços, projetos, soluções complexas). | Área requisitante + Compras | Sim, como concorrência/BID formal.       | Pode originar contratos SAP e/ou POs vinculadas.          | Ex.: 10 dias/ se necessário VT 15 dias            | Envolve critérios técnicos, cronograma, metodologia, equipe, SLAs; exige análise mais profunda.           |
 | Desvio de Processo  | Quando o fluxo padrão não pode ser seguido (urgência real, risco operacional, falha sistêmica etc.). | Área requisitante (com justificativa) | Não, via de regra dispensa BID, mas exige justificativa formal e aprovação extra. | Não é foco primário, pode gerar PO pontual.              | Ex.: tratar “o mais rápido possível”, com aprovação em poucas horas/dia | Sempre documentado em formulário de desvio; exceção, não regra. Monitorado por auditoria/compliance.      |
 | Single Sourcing     | Quando só um fornecedor é elegível (exclusividade técnica, contrato global, garantia etc.). | Área requisitante + Compras | Não há BID competitivo, mas exige análise de mercado mínima e justificativa. | Pode e deve ser vinculado a contrato SAP, quando aplicável. | Ex.: 5 a 10 dias             | Sempre com Formulário de Single Sourcing, avaliação de risco e aprovações superiores.                      |
 | Itens de Catálogo   | Quando o item já está em catálogo negociado (grande BID prévio com players como Leroy, Obramax etc.). | Área requisitante          | Não. O BID já foi feito anteriormente por Compras. | Sim. Deve usar contrato SAP para puxar preços tabelados. | Ex.: 0 a 2 dias (quase imediato) | RC aprovada + contrato SAP. Requisitante pode emitir PO (se política permitir) ou Compras emite sem novo BID. |
