@@ -161,6 +161,8 @@ A ideia é que qualquer pessoa, lendo apenas esta parte, consiga entender:
 
 > A qualificação escolhida pelo requisitante na RC (RFI, RFQ, RFP, Desvio de Processo, Single Sourcing, Itens de Catálogo) define como Compras irá conduzir o processo (Cap. 2) e qual será o SLA esperado.
 
+>> Demandas de alta complexidade o requisitante deve indicar 3 fornecedores.
+
 ---
 
 ### 1.3.1. RFI – Request for Information
@@ -265,31 +267,10 @@ A RFP é um **pedido de proposta técnica + comercial**. Ela é utilizada quando
 ### 1.3.4. Tomada de Preço
 
 **O que é**  
-A tomada de preço é uma **cotação simplificada**, com um fornecedor base, para **itens de menor valor e baixa complexidade**.
-
-**Quando usar**
-
-- Compras pontuais (ex.: pequenos materiais, serviços de rotina simples, itens não estratégicos);  
-- Quando a empresa já conhece alguns fornecedores que prestam aquele serviço ou fornecem aquele item;  
-- Quando o valor está dentro do limite definido na política para tomada de preço.
-
-**O que o requisitante precisa fazer**
-
-- Garantir que a RC traga o **escopo mínimo necessário**;  
-- Respeitar as regras de baseline (sem marketplace 3P, sem orçamento informal em serviços);  
-- Enviar a demanda ao Compras pelo formulário padronizado.
-
-**Como Compras atua**
-
-- Coleta **pelo menos 2–3 propostas** de fornecedores habilitados;  
-- Compara preços e condições;  
-- Recomenda o fornecedor mais adequado;  
-- Formaliza isso na PO ou em contrato, conforme o caso.
-
-**Ponto de atenção**
-
-- Tomada de preço **não é** um BID completo, mas deve respeitar as regras de **qualificação de fornecedor e baseline**;  
-- Não deve ser usada para **“empurrar” compras de alto valor** que deveriam estar em BID ou contrato.
+A tomada de preço é uma **cotação simplificada**, com 1(hum) fornecedor base, sem necessidade de concorrência.
+Vale lembrar - não será considerado referências de mercado de marketplace.
+Varejistas - apenas através do canal corporativo.
+Necessário orçamento em PDF em papel timbrado.
 
 ---
 
@@ -335,10 +316,9 @@ A concorrência/BID é um **processo estruturado de competição** entre fornece
 Single Sourcing é a **contratação de um único fornecedor**, sem competição aberta, por motivo justificado.
 
 **Quando usar**
-
+- Usar premissas do forms
 - Exclusividade tecnológica ou comercial (fabricante único, garantia, licenças proprietárias);  
 - Contratos globais/corporativos que determinam fornecedor;  
-- Situações em que a competição é artificial (só um player realmente pode atender).
 
 **O que o requisitante precisa fazer**
 
@@ -362,7 +342,7 @@ Single Sourcing é a **contratação de um único fornecedor**, sem competição
 ### 1.3.7. Desvio de Processo
 
 **O que é**  
-Desvio de processo é a **autorização formal para não seguir o fluxo padrão** (por exemplo, não fazer cotação, pular etapas ou regularizar algo já executado).
+Desvio de processo é a **autorização formal para não seguir o fluxo padrão** (por exemplo, não fazer cotação, pular etapas ou regularizar algo já executado). Quando não há tempo hábil de seguir o SLA de compras. (trazer os sla´s de RFQ etc..)
 
 **Quando usar**
 
